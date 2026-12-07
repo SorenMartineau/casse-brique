@@ -46,5 +46,15 @@ void deplacePlateforme(char input, int width, int height, char tab[50][30]){
     if (input == 'q'){
         
     }
+void direction_balle(char tab [50][30], int position[4]){
+    char tab_speculatif [3][3];
+    int gauche = 0;
+    int diag
+    if(tab_speculatif[1])
+
+
+}
+
+void avancer_balle(char tab[50][30]){
 
 }
