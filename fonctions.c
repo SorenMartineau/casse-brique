@@ -44,4 +44,17 @@ void direction_balle(char tab [50][30], int position[4]){
 
 void avancer_balle(char tab[50][30]){
 
+
+
+void deplacePlateforme(char input, int width, int height, char tab[50][30]){
+
+    int coor[100][2];
+    int counter = searchCharacter('=', coor[100][2], width, height, tab);
+
+
+
+    if (input == 'q'){
+        
+    }
+
 }
