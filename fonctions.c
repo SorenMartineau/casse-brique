@@ -88,4 +88,19 @@ void avancer_balle(int x, int y, int width, int height, char tab[50][30]){
 }
 
 
+void casser_briques(char tab[50][30], int position_balle[4], int position_brique[4]){
+    // la fonction attend deux tableaux position balle et briques avec les tableaux int de coordonées int[x, y]
+    int bloc_casse_x = 0;
+    int bloc_casse_y = 0;
+
+    if(position_brique[1] == position_balle[1]-1){
+         bloc_casse_x = position_brique[0];
+         bloc_casse_y = position_brique[1];
+        tab[bloc_casse_x][bloc_casse_y]=' ';
+    }
+    return;
+    // ne pas oublier de mettre dans le main un compteur qui compte le nb de briques casées
+}
+
+
 
