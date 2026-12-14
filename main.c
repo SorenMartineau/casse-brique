@@ -28,8 +28,6 @@ int main()
     system("cls");
 
     Sleep(100); // pause de 100 ms
-
-    char tab[50][30] = {};
      
 
 
