@@ -78,15 +78,13 @@ void direction_balle(char tab [50][30], int position[4]){
 
 }
 
-void avancer_balle(int x, int y, char tab[50][30]){
+void avancer_balle(int x, int y, int width, int height, char tab[50][30]){
 
     int coor[100][2];
     int size = searchCharacter('O', coor, width, height, tab);   
 
-    if (x == 1){
-        
-    }
-
+    tab[coor[0][0]][coor[0][1]] = ' ';
+    tab[coor[size][0] + x][coor[size][1] + y] = 'O';
 }
 
 
