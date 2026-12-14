@@ -36,43 +36,18 @@ int searchCharacter(char ch, int coor[100][2], int width, int height, char tab[5
 
 
 
-void deplacePlateforme(char input, int width, int height, char tab[50][30], ){
-
-    int coor[100][2];
-    int counter = searchCharacter('=', coor[100][2], width, height, tab);
-
-
-
-    if (input == 'q'){
-        
-    }
-
-}
-
-void directionballe(char tab [50][30], int position[4], int coor[100][2]){
-    char tab_speculatif [3][3];
-    int diagGaucheHaut = 0;
-    int diagDroiteHaut = 0;
-    int diagDroiteBas = 0;
-    int diagGaucheBas = 0;
-
-    if()
-}
-
-
-
 void deplacePlateforme(char input, int width, int height, char tab[50][30]){
 
     int coor[100][2];
-    int counter = searchCharacter('=', coor[100][2], width, height, tab);
-
-
+    int size = searchCharacter('=', coor, width, height, tab);
 
     if (input == 'q'){
-        
+        if (coor[0][0] != 0){
+            tab[coor[0][0] - 1][coor[0][1]] = '=';
+            tab[coor[size][0] - 1][coor[size][1]] = ' ';
+        }
     }
 
-<<<<<<< HEAD
     if (input == 'd'){
         if (coor[size][0] != 0){
             tab[coor[0][0] + 1][coor[0][1]] = ' ';
@@ -103,8 +78,16 @@ void direction_balle(char tab [50][30], int position[4]){
 
 }
 
-void avancer_balle(char tab[50][30]){
+void avancer_balle(int x, int y, char tab[50][30]){
 
-=======
+    int coor[100][2];
+    int size = searchCharacter('O', coor, width, height, tab);   
+
+    if (x == 1){
+        
+    }
+
 }
->>>>>>> c677ef1cd95058e2de1f39dbbcd5b366101147e5
+
+
+
