@@ -103,4 +103,3 @@ void casser_briques(char tab[50][30], int position_balle[4], int position_brique
 }
 
 
-

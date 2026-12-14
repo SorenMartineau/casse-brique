@@ -28,6 +28,21 @@ int main()
     system("cls");
 
     Sleep(100); // pause de 100 ms
+
+    int brique_totales = 0;
+    int briques_detruites = 0;
+    printf("TUTORIEL : Q POUR BOUGER A GAUCHE ET D POUR BOUGER A DROITE (appuyer sur entree pour continuer) \n");
+    getchar();
+    system("cls"); // nettoie le terminal pour afficher le casse brique
+
+    while(brique_totales =! briques_detruites ){
+        affichage(50, 30, tab[50][30]);
+        deplacePlateforme(lireCommandeNonBloquante(), 50, 30, tab[50][30]);
+        
+
+
+    }
+
      
 
 
