@@ -21,7 +21,7 @@ int searchCharacter(char ch, int coor[100][2], int width, int height, char tab[5
     int counter = 0;
 
     for (int i = 0; i < width; i++){
-        for (int j = 0; i < height; j++){
+        for (int j = 0; j < height; j++){
             if (tab[i][j] == ch){
                 coor[counter][0] = i;
                 coor[counter][1] = j;
@@ -53,6 +53,17 @@ void deplacePlateforme(char input, int width, int height, char tab[50][30]){
             tab[coor[0][0] + 1][coor[0][1]] = ' ';
             tab[coor[size][0] + 1][coor[size][1]] = '=';
         }
+    }
+}
+
+
+void affichage(int width, int height, char tab[50][30]){
+
+    for (int i = 0; i < width; i++){
+        for (int j = 0; j < height; j++){
+            printf("%c", tab[i][j]);
+        }
+        printf("\n");
     }
 }
 

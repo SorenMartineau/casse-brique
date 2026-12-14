@@ -5,5 +5,6 @@
 char lireCommandeNonBloquante();
 int searchCharacter(char ch, int coor[100][2], int width, int height, char tab[50][30]);
 void deplacePlateforme(char input, int width, int height, char tab[50][30]);
+void affichage(int width, int height, char tab[50][30]);
 
 #endif
